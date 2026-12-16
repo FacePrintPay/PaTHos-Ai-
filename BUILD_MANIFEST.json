@@ -1,0 +1,11 @@
+{
+  "node": "PaTHos-Ai-",
+  "repo": "FacePrintPay/PaTHos-Ai-",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/PaTHos-Ai-_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 31,
+  "ts": "2026-12-16T12:58:17Z"
+}

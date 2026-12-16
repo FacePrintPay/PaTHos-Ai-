@@ -1,22 +1,13 @@
 # PaTHos-Ai-
 
-- package-lock.json
-- package.json
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- generated/2026-11-25/task_1795607414.py
-- generated/2026-11-25/task_1795607415.py
-- generated/2026-11-25/task_1795607427.py
-- generated/2026-11-25/task_1795607428.py
-- generated/2026-11-25/task_1795607474.py
-- generated/2026-11-25/task_1795607483.py
-- generated/2026-11-25/task_1795607558.py
-- generated_code/task_20261204_222717.py
-- generated_code/task_20261204_224517.py
-- generated_code/task_20261204_224521.py
-- generated_code/task_20261204_224523.py
-- generated_code/task_20261204_224526.py
-- generated_code/task_20261204_224528.py
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
+**Sovereign AIOS Node** • `FacePrintPay/PaTHos-Ai-` • License: `Apache-2.0`
+
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=PaTHos-Ai-&repo=FacePrintPay/PaTHos-Ai-)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=PaTHos-Ai-&repo=FacePrintPay/PaTHos-Ai-)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/PaTHos-Ai-_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (31 Files)
+`{"Python": 13, "HTML": 4, "SQL": 1, "Shell": 1}`
