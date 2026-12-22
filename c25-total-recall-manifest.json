@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/PaTHos-Ai-",
+  "stack": [
+    ".py(13)",
+    ".json(7)",
+    ".html(6)",
+    ".md(3)"
+  ],
+  "what_it_does": "PaTHos-Kre8/ \u251c\u2500\u2500 pathos/ \u2502   \u251c\u2500\u2500 mercury.py \u2502   \u251c\u2500\u2500 venus.py \u2502   \u251c\u2500\u2500 ... \u251c\u2500\u2500 kre8/ \u2502   \u251c\u2500\u2500 kre8.py \u2502   \u251c\u2500\u2500 templates/ \u2502   \u2514\u2500\u2500 static/ \u251c\u2500\u2500 stargate/ \u2502   \u2514\u2500\u2500 stargate.py \u251c\u2500\u2500 server.py \u251c\u2500\u2500 Dockerfile \u251c\u2500\u2500 docker-compose.yml \u251c\u2500\u2500 requirements.txt \u251c\u2500\u2500 README.md \u251c\u2500\u2500 post_build.sh \u251c\u2500\u2500 .env.template \u2514\u2500\u2500 press_release.pdf",
+  "file_count": 44,
+  "gh_pages_url": "https://faceprintpay.github.io/PaTHos-Ai-/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/PaTHos-Ai-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/PaTHos-Ai-/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/PaTHos-Ai-/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/github_all_repos/PaThosAi/README.md"
+  ],
+  "synced_at": "2026-12-21T21:24:52.547279"
+}
